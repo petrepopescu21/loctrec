@@ -84,7 +84,7 @@ jobs:
     concurrency: { group: deploy-aks-istio, cancel-in-progress: false }
     permissions: { contents: read }
     steps:
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -123,7 +123,7 @@ jobs:
     permissions: { contents: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -145,7 +145,7 @@ jobs:
     permissions: { contents: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -167,7 +167,7 @@ jobs:
     permissions: { contents: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -193,7 +193,7 @@ jobs:
     concurrency: { group: deploy-aks-ghcr-secret, cancel-in-progress: false }
     permissions: { contents: read, packages: read }
     steps:
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -215,7 +215,7 @@ jobs:
     permissions: { contents: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -233,7 +233,7 @@ jobs:
     permissions: { contents: read, packages: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -267,7 +267,7 @@ jobs:
     permissions: { contents: read, packages: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
@@ -293,7 +293,7 @@ jobs:
     permissions: { contents: read, packages: read }
     steps:
       - uses: actions/checkout@v6
-      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-kubectl@v5
       - uses: azure/setup-helm@v4
       - name: Write kubeconfig
         run: |
