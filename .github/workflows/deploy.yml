@@ -85,7 +85,7 @@ jobs:
     permissions: { contents: read }
     steps:
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -124,7 +124,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -146,7 +146,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -168,7 +168,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -234,7 +234,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -268,7 +268,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
@@ -294,7 +294,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: azure/setup-kubectl@v4
-      - uses: azure/setup-helm@v4
+      - uses: azure/setup-helm@v5
       - name: Write kubeconfig
         run: |
           mkdir -p ~/.kube
